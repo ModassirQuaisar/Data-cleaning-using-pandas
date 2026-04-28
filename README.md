@@ -1,10 +1,8 @@
-<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/0ff54943-1f1b-4044-a6b6-1c41491adeb9"  />
-<img width="100" height="100" src= "https://p.kindpng.com/picc/s/81-811458_jupyter-notebook-logo-hd-png-download.png" alt = "jupyter Notebook"/>
-
-
-# Data Cleaning Using Pandas Task.
-
-- In This Task, I have successfully cleaned the "Customer Call List" dataset by performing the following steps:
+<h1 align="center">Data Cleaning using Pandas</h1>
+<p align="center"> In This Task, I have successfully cleaned the "Customer Call List" dataset by performing the following steps:</p>
+<p align="center">
+<img width="20%" height="150" alt="image" src="https://github.com/user-attachments/assets/0ff54943-1f1b-4044-a6b6-1c41491adeb9"><img width="20%" height="150" src= "https://p.kindpng.com/picc/s/81-811458_jupyter-notebook-logo-hd-png-download.png" alt = "jupyter Notebook"/>
+</p>
   
   # 1. Removed Duplicates:
     - Ensured all rows are unique.
