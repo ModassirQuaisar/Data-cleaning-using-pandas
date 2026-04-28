@@ -52,3 +52,13 @@
 - Identify values that fall outside expected ranges
   - (e.g., a person's age listed as 200).
 - Filter out outliers: You can define a range and keep only the valid data: df = df[(df['Age'] > 0) & (df['Age'] < 100)].
+
+# Links
+1. Cleaned Data (after Cleaning Data):
+- (https://github.com/ModassirQuaisar/Data-cleaning-using-pandas/blob/master/Cleaned_Customer_Call_List.csv)
+
+2. Raw Data (Before Cleaning Data):
+- (https://github.com/ModassirQuaisar/Data-cleaning-using-pandas/blob/master/Customer%20Call%20List.xlsx)
+
+3. Jupyter Notebook (Cleaning Execution Workflow)
+- (https://github.com/ModassirQuaisar/Data-cleaning-using-pandas/blob/master/Data%20Cleaning%20with%20Pandas.ipynb)
